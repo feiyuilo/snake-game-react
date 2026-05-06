@@ -1,0 +1,91 @@
+:root {
+  font-family: "Microsoft YaHei", system-ui, -apple-system, Segoe UI, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top, #1e293b, #0f172a);
+}
+
+.app {
+  position: relative;
+  width: min(92vw, 560px);
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+.score,
+.hint {
+  margin: 4px 0;
+}
+
+.board {
+  margin: 16px auto;
+  width: min(92vw, 560px);
+  aspect-ratio: 1;
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  grid-template-rows: repeat(20, 1fr);
+  gap: 2px;
+  padding: 10px;
+  border-radius: 12px;
+  background: #111827;
+  border: 1px solid #334155;
+}
+
+.cell {
+  border-radius: 3px;
+  background: #1f2937;
+}
+
+.cell-snake {
+  background: #22c55e;
+}
+
+.cell-head {
+  background: #16a34a;
+}
+
+.cell-food {
+  background: #ef4444;
+}
+
+.overlay {
+  position: absolute;
+  inset: 95px 0 68px;
+  display: grid;
+  place-content: center;
+  gap: 12px;
+  background: rgba(2, 6, 23, 0.72);
+  border-radius: 12px;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 15px;
+  color: #0f172a;
+  background: #e2e8f0;
+}
+
+button:hover {
+  background: #f8fafc;
+}
+
+.restart {
+  margin-top: 6px;
+}
